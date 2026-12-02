@@ -7,6 +7,3 @@ This is only the chat-bot, you can visit the official page of House In Space to 
 
 
 
-nJWAWdWB8wgQtmL*
-
-wrYujqA2JNM2Hnq*
