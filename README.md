@@ -1,3 +1,4 @@
+<img width="1155" height="655" alt="Captura de pantalla 2026-12-02 a la(s) 10 46 33 a m" src="https://github.com/user-attachments/assets/165c91e2-e960-4de8-8532-8a1d39425b4b" />
 # The Live In Mars & Moon
 This is the Live in Mars & Moon Chat-bot code, you can create all the models about houses in mars, moon and the space.
 
